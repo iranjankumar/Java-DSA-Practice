@@ -1,0 +1,18 @@
+
+//Multiplication table of N
+import java.util.*;
+public class multilpication {
+    public static void main(String[] args) {
+        System.out.print("Table of the Number:" );
+        Scanner sc = new Scanner(System.in);
+        int n =sc.nextInt();
+        for(int i =1;i<=10;i++){
+            System.out.println(n+"X"+i+"="+(n*i));
+
+        }
+
+        sc.close();
+
+        
+    }
+}
