@@ -14,3 +14,4 @@ public class calc{
         sc.close();
     }
 }
+// Complete Day-1 of Java Practise
