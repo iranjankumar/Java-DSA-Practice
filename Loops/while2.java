@@ -12,3 +12,5 @@ public class while2 {
         }
     }
 }
+
+// Day 2
